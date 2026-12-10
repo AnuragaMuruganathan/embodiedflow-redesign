@@ -1,0 +1,13 @@
+{
+  "site": "embodiedflow",
+  "industry": "yoga-school",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": [], "layout": ["#62 Asymmetric Grid"], "interaction": ["#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Avenir Book"],
+  "palette": ["#23629A", "#183D5A", "#8A6468", "#F7F0EB"],
+  "hero": "full-bleed movement video, giant sentence-case title rising word by word at lower left, blush cream header above",
+  "sections": ["video hero", "three-column photo-text-photo triptych with 4px seams", "training trio: two photo cards + navy certification path", "online practice split with photo tiles as tabs", "navy event ledger with hover-swapped photo", "alumni voices with name switcher beside a full-height photo", "founder square portrait + team tiles + faculty ledger", "contact split + light footer"],
+  "motifs": ["kundalini coil glyph from the logo used as small static list markers and one faint footer mark"],
+  "components": ["KineticTitle", "PhotoTabs", "EventLedger", "VoiceSwitcher", "CoilMark"],
+  "header": "non-sticky, logo left, menu centre, mauve pill right",
+  "footer": "single band in deeper blush with logo, links and email"
+}
