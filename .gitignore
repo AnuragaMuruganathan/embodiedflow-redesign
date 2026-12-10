@@ -45,3 +45,6 @@ qa/
 audit/
 *.log
 assets-original/
+
+.vercel
+.env*
